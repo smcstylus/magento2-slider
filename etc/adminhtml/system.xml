@@ -1,0 +1,368 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_Slider – System configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-slider
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="smc_slider" translate="label" sortOrder="390" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Slider</label>
+            <tab>smcstylus</tab>
+            <resource>SMCstylus_Slider::config</resource>
+            <group id="general" translate="label comment" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General</label>
+                <comment>Every use below has its own switch and is off after installation; with a switch off, the theme's own gallery or carousel stays.</comment>
+                <field id="theme" translate="label comment" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Look</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Theme</source_model>
+                    <comment>Colours and shape of the arrows, dots and buttons. A theme can fine-tune them with the --ss-* CSS custom properties.</comment>
+                </field>
+                <field id="dots" translate="label comment" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Dots of the Carousels</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Dots</source_model>
+                    <comment>The dots next to a carousel's arrows. The product gallery uses thumbnails instead.</comment>
+                </field>
+                <field id="carousel_video_autoplay" translate="label comment" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Carousels: Start the video when its slide is reached</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>For the carousels and the home banner. The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.</comment>
+                </field>
+                <field id="carousel_video_sound" translate="label comment" type="select" sortOrder="95" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Carousels: With sound</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.</comment>
+                    <depends>
+                        <field id="carousel_video_autoplay">1</field>
+                    </depends>
+                </field>
+            </group>
+            <group id="gallery" translate="label comment" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Product Gallery</label>
+                <comment>The product page gallery: the large image with the thumbnails under it, magnifier on hover, fullscreen on click. Needs a theme whose gallery template supports it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="autoplay" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Autoplay (ms)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time between two images; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.</comment>
+                </field>
+                <field id="autoplay_button" translate="label" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Pause / Play Button</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="magnify_touch" translate="label comment" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Magnifier on Phones</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A long press shows a round lens above the finger.</comment>
+                </field>
+                <field id="discount_label" translate="label comment" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Discount Label</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>The theme's discount badge over the large image, while this gallery is in use.</comment>
+                </field>
+                <field id="other_labels" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Other Labels (New, etc.)</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>The theme's other badges over the large image, while this gallery is in use.</comment>
+                </field>
+                <field id="video_autoplay" translate="label comment" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Start the video when its slide is reached</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.</comment>
+                </field>
+                <field id="video_sound" translate="label comment" type="select" sortOrder="95" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>With sound</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.</comment>
+                    <depends>
+                        <field id="video_autoplay">1</field>
+                    </depends>
+                </field>
+            </group>
+            <group id="album" translate="label comment" sortOrder="25" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Gallery Album Pages (Bss Gallery)</label>
+                <comment>Each album page of the Bss Gallery extension as a gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The list of albums stays as it is. Needs a theme whose album template supports it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="magnify_touch" translate="label comment" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Magnifier on Phones</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A long press shows a round lens above the finger.</comment>
+                </field>
+                <field id="video_autoplay" translate="label comment" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Start the video when its slide is reached</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.</comment>
+                </field>
+                <field id="video_sound" translate="label comment" type="select" sortOrder="95" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>With sound</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.</comment>
+                    <depends>
+                        <field id="video_autoplay">1</field>
+                    </depends>
+                </field>
+            </group>
+            <group id="related" translate="label comment" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Related Products</label>
+                <comment>The related / similar products carousel on the product page: the title on the left, the dots and the arrows on its right. Needs a theme whose templates support it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="card_width" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Card Width (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-100-600</validate>
+                    <comment>Every card keeps this width; as many as fit the width are shown and the others scroll.</comment>
+                </field>
+                <field id="gap" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Space between Cards (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-60</validate>
+                </field>
+                <field id="autoplay" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Autoplay (ms)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.</comment>
+                </field>
+                <field id="autoplay_button" translate="label" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Pause / Play Button</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="free" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Free Scrolling</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.</comment>
+                </field>
+                <field id="dots_max" translate="label comment" type="text" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Most Dots Shown</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>With more cards, the dots become a moving window. 0 = all.</comment>
+                </field>
+                <field id="easing" translate="label" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Motion</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Easing</source_model>
+                </field>
+                <field id="add_to_cart" translate="label comment" type="select" sortOrder="100" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Add-to-Cart Button</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>Under each card. Without it, the whole card opens the product.</comment>
+                </field>
+            </group>
+            <group id="blog_product_posts" translate="label comment" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Blog: Articles about This Product</label>
+                <comment>The carousel of SMCstylus Blog's "Articles about this product" widget on the product page (Display: Carousel).</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="card_width" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Card Width (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-100-600</validate>
+                    <comment>Every card keeps this width; as many as fit the width are shown and the others scroll.</comment>
+                </field>
+                <field id="gap" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Space between Cards (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-60</validate>
+                </field>
+                <field id="autoplay" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Autoplay (ms)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.</comment>
+                </field>
+                <field id="autoplay_button" translate="label" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Pause / Play Button</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="free" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Free Scrolling</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.</comment>
+                </field>
+                <field id="dots_max" translate="label comment" type="text" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Most Dots Shown</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>With more cards, the dots become a moving window. 0 = all.</comment>
+                </field>
+                <field id="easing" translate="label" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Motion</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Easing</source_model>
+                </field>
+            </group>
+            <group id="blog_carousels" translate="label comment" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Blog Carousels</label>
+                <comment>Recent, popular and related posts and the products of a post. They use SMCstylus Slider when SMCstylus Blog's "Carousel Library" setting says so, with no autoplay.</comment>
+                <field id="card_width" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Card Width (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-100-600</validate>
+                    <comment>Every card keeps this width; as many as fit the width are shown and the others scroll.</comment>
+                </field>
+                <field id="gap" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Space between Cards (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-60</validate>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="free" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Free Scrolling</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.</comment>
+                </field>
+                <field id="dots_max" translate="label comment" type="text" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Most Dots Shown</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>With more cards, the dots become a moving window. 0 = all.</comment>
+                </field>
+                <field id="easing" translate="label" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Motion</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Easing</source_model>
+                </field>
+            </group>
+            <group id="home_banner" translate="label comment" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Home Banner</label>
+                <comment>The large banner at the top of the home page, one image at a time, with the dots over it. The first image shows at once, before any script. Needs a theme whose templates support it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="autoplay" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Autoplay (ms)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time between two images; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.</comment>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="touch_drag" translate="label" type="select" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Swipe on Phones</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+            <group id="home_products" translate="label comment" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Home: Product Carousels</label>
+                <comment>The product carousels of the home page (Smartwave Filterproducts): the theme's cards, with this module's title row, dots and arrows. Needs a theme whose templates support it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="card_width" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Card Width (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-100-600</validate>
+                    <comment>Every card keeps this width; as many as fit the width are shown and the others scroll.</comment>
+                </field>
+                <field id="gap" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Space between Cards (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-60</validate>
+                </field>
+                <field id="autoplay" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Autoplay (ms)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.</comment>
+                </field>
+                <field id="autoplay_button" translate="label" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Pause / Play Button</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="free" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Free Scrolling</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.</comment>
+                </field>
+                <field id="dots_max" translate="label comment" type="text" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Most Dots Shown</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>With more cards, the dots become a moving window. 0 = all.</comment>
+                </field>
+                <field id="easing" translate="label" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Motion</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Easing</source_model>
+                </field>
+            </group>
+            <group id="home_inspiration" translate="label comment" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Home: Design Ideas Grid</label>
+                <comment>On phones (767 px and narrower) the design ideas grid of the home page becomes a slider, one card with the next one peeking in; on larger screens it stays a plain grid. Needs a theme whose templates support it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+            <group id="upsell" translate="label comment" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Up-sell Products</label>
+                <comment>The up-sell box on the product page: the same cards as the related products, without a title. Needs a theme whose templates support it.</comment>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Use SMCstylus Slider</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="card_width" translate="label comment" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Card Width (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-100-600</validate>
+                    <comment>Every card keeps this width; as many as fit the width are shown and the others scroll.</comment>
+                </field>
+                <field id="gap" translate="label" type="text" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Space between Cards (px)</label>
+                    <validate>required-entry validate-digits validate-digits-range digits-range-0-60</validate>
+                </field>
+                <field id="autoplay" translate="label comment" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Autoplay (ms)</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.</comment>
+                </field>
+                <field id="autoplay_button" translate="label" type="select" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Pause / Play Button</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="loop" translate="label" type="select" sortOrder="60" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Loop</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="free" translate="label comment" type="select" sortOrder="70" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Free Scrolling</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <comment>A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.</comment>
+                </field>
+                <field id="dots_max" translate="label comment" type="text" sortOrder="80" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Most Dots Shown</label>
+                    <validate>required-entry validate-digits</validate>
+                    <comment>With more cards, the dots become a moving window. 0 = all.</comment>
+                </field>
+                <field id="easing" translate="label" type="select" sortOrder="90" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
+                    <label>Motion</label>
+                    <source_model>SMCstylus\Slider\Model\Config\Source\Easing</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

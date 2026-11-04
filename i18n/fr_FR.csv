@@ -1,0 +1,137 @@
+SMCstylus Slider - Help,SMCstylus Slider - Aide
+SMCstylus Slider - About,SMCstylus Slider - À propos
+SMCstylus Modules,Modules SMCstylus
+Slider,Slider
+Configuration,Configuration
+Help,Aide
+About Page,Page À propos
+About,À propos
+General,Général
+"Every use below has its own switch and is off after installation; with a switch off, the theme's own gallery or carousel stays.","Chaque usage ci-dessous a son propre interrupteur et il est désactivé après l'installation ; interrupteur désactivé, la galerie ou le carrousel du thème reste."
+Look,Apparence
+"Colours and shape of the arrows, dots and buttons. A theme can fine-tune them with the --ss-* CSS custom properties.","Couleurs et forme des flèches, points et boutons. Un thème peut les ajuster avec les propriétés CSS --ss-*."
+Dots of the Carousels,Points des carrousels
+The dots next to a carousel's arrows. The product gallery uses thumbnails instead.,Les points à côté des flèches d'un carrousel. La galerie du produit utilise des vignettes à la place.
+Product Gallery,Galerie du produit
+"The product page gallery: the large image with the thumbnails under it, magnifier on hover, fullscreen on click. Needs a theme whose gallery template supports it.","La galerie de la page produit : la grande image avec les vignettes dessous, loupe au survol, plein écran au clic. Nécessite un thème dont le gabarit de galerie la prend en charge."
+Use SMCstylus Slider,Utiliser SMCstylus Slider
+Autoplay (ms),Lecture automatique (ms)
+"Time between two images; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Temps entre deux images ; 0 = pas de lecture automatique. Elle s'arrête au survol, au focus clavier, dans un onglet caché et hors écran."
+Pause / Play Button,Bouton pause / lecture
+Loop,Boucle
+Magnifier on Phones,Loupe sur les téléphones
+A long press shows a round lens above the finger.,Un appui long affiche une loupe ronde au-dessus du doigt.
+Discount Label,Étiquette de remise
+"The theme's discount badge over the large image, while this gallery is in use.","Le badge de remise du thème sur la grande image, lorsque cette galerie est utilisée."
+"Other Labels (New, etc.)","Autres étiquettes (nouveau, etc.)"
+"The theme's other badges over the large image, while this gallery is in use.","Les autres badges du thème sur la grande image, lorsque cette galerie est utilisée."
+The theme's discount badge over the large image. Default: Yes.,Le badge de remise du thème sur la grande image. Par défaut : Oui.
+The theme's other badges over the large image. Default: No.,Les autres badges du thème sur la grande image. Par défaut : Non.
+Banners,Bannières
+Home Banner,Bannière de la page d'accueil
+"The large banner at the top of the home page, one image at a time, with the dots over it. The first image shows at once, before any script. Needs a theme whose templates support it.","La grande bannière en haut de la page d'accueil, une image à la fois, avec les points dessus. La première image s'affiche aussitôt, avant tout script. Nécessite un thème dont les gabarits la prennent en charge."
+Swipe on Phones,Balayage sur les téléphones
+Home: Product Carousels,Accueil : carrousels de produits
+"The product carousels of the home page (Smartwave Filterproducts): the theme's cards, with this module's title row, dots and arrows. Needs a theme whose templates support it.","Les carrousels de produits de la page d'accueil (Smartwave Filterproducts) : les cartes du thème, avec la ligne de titre, les points et les flèches de ce module. Nécessite un thème dont les gabarits les prennent en charge."
+Home: Design Ideas Grid,Accueil : grille d'idées déco
+"On phones (767 px and narrower) the design ideas grid of the home page becomes a slider, one card with the next one peeking in; on larger screens it stays a plain grid. Needs a theme whose templates support it.","Sur les téléphones (767 px et moins) la grille d'idées de la page d'accueil devient un slider, une carte avec la suivante qui dépasse ; sur les grands écrans elle reste une grille simple. Nécessite un thème dont les gabarits la prennent en charge."
+Up-sell Products,Produits de vente incitative
+"The up-sell box on the product page: the same cards as the related products, without a title. Needs a theme whose templates support it.","Le bloc de vente incitative de la page produit : les mêmes cartes que les produits associés, sans titre. Nécessite un thème dont les gabarits le prennent en charge."
+6. Home page and up-sell box,6. Page d'accueil et bloc de vente incitative
+"Each has its own switch. With all the Owl Carousel uses on and the gallery on, the page no longer requests Owl Carousel or Fotorama files.","Chacun a son interrupteur. Avec tous les usages d'Owl Carousel et la galerie activés, la page ne demande plus de fichiers Owl Carousel ou Fotorama."
+"One image at a time, dots over it, the first image without waiting for a script. Default: a new image every 3000 ms, in a loop, no swipe on phones. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Une image à la fois, les points dessus, la première image sans attendre de script. Par défaut : une nouvelle image toutes les 3000 ms, en boucle, sans balayage sur téléphone. Elle s'arrête au survol, au focus clavier, dans un onglet caché et hors écran."
+"The theme's own product cards stay; the title row, dots and arrows are this module's. Card width 265 px, 20 px between cards, no autoplay.","Les cartes produit du thème restent ; la ligne de titre, les points et les flèches sont ceux de ce module. Largeur de carte 265 px, 20 px entre les cartes, sans lecture automatique."
+"A slider on phones, one card with the next one peeking in; a plain grid on larger screens.","Un slider sur les téléphones, une carte avec la suivante qui dépasse ; une grille simple sur les grands écrans."
+"The cards of the related products, square pictures, no title. Card width 155 px, no autoplay.","Les cartes des produits associés, images carrées, sans titre. Largeur de carte 155 px, sans lecture automatique."
+7. For theme developers,7. Pour les développeurs de thèmes
+Gallery Album Pages (Bss Gallery),Pages d'album de la galerie (Bss Gallery)
+"Each album page of the Bss Gallery extension as a gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The list of albums stays as it is. Needs a theme whose album template supports it.","Chaque page d'album de l'extension Bss Gallery sous forme de galerie : la grande image avec son titre et sa description dessous, les vignettes en bas, plein écran et zoom au clic. La liste des albums reste telle quelle. Nécessite un thème dont le gabarit d'album la prend en charge."
+Related Products,Produits associés
+"The related / similar products carousel on the product page: the title on the left, the dots and the arrows on its right. Needs a theme whose templates support it.","Le carrousel des produits associés sur la page produit : le titre à gauche, les points et les flèches à sa droite. Nécessite un thème dont les gabarits le prennent en charge."
+Card Width (px),Largeur de la carte (px)
+Every card keeps this width; as many as fit the width are shown and the others scroll.,"Chaque carte garde cette largeur ; autant que la largeur le permet sont affichées, les autres défilent."
+Space between Cards (px),Espace entre les cartes (px)
+"Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Temps entre deux mouvements ; 0 = pas de lecture automatique. Elle s'arrête au survol, au focus clavier, dans un onglet caché et hors écran."
+Free Scrolling,Défilement libre
+"A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.","Un balayage continue sur sa lancée et s'arrête n'importe où, au lieu de se caler sur une carte."
+Most Dots Shown,Nombre maximal de points
+"With more cards, the dots become a moving window. 0 = all.","Avec plus de cartes, les points deviennent une fenêtre mobile. 0 = tous."
+Motion,Mouvement
+Add-to-Cart Button,Bouton Ajouter au panier
+"Under each card. Without it, the whole card opens the product.","Sous chaque carte. Sans lui, toute la carte ouvre le produit."
+Blog: Articles about This Product,Blog : articles sur ce produit
+"The carousel of SMCstylus Blog's ""Articles about this product"" widget on the product page (Display: Carousel).","Le carrousel du widget « Articles sur ce produit » de SMCstylus Blog, sur la page produit (Affichage : Carrousel)."
+Blog Carousels,Carrousels du blog
+"Recent, popular and related posts and the products of a post. They use SMCstylus Slider when SMCstylus Blog's ""Carousel Library"" setting says so, with no autoplay.","Articles récents, populaires et similaires, et produits d'un article. Ils utilisent SMCstylus Slider lorsque le réglage « Carousel Library » de SMCstylus Blog le demande, sans lecture automatique."
+Open fullscreen,Ouvrir en plein écran
+Close,Fermer
+Image %1,Image %1
+Play video,Lire la vidéo
+Images,Images
+Product images,Images du produit
+Thumbnails,Vignettes
+Carousel,Carrousel
+Previous,Précédent
+Next,Suivant
+%1 of %2,%1 sur %2
+Go to slide %1,Aller à l'élément %1
+Play,Lecture
+Pause,Pause
+iOS (soft stop),iOS (arrêt doux)
+Smooth,Douce
+Snappy,Vive
+Spring,Ressort
+Back,Avec retour
+Linear,Linéaire
+Round dots,Points ronds
+Bar (the active dot stretches),Barre (le point actif s'allonge)
+Lines,Lignes
+Capsule,Capsule
+None,Aucun
+Plain,Simple
+Classic,Classic
+Aurora,Aurora
+Vision,Vision
+Mono,Mono
+1. What it does,1. Ce qu'il fait
+"The module brings the SMCstylus Slider library (carousel and product gallery, no dependencies) to the shop: the product gallery, the gallery album pages, the related and up-sell products, the home page carousels and the blog carousels can run on it.","Le module apporte à la boutique la bibliothèque SMCstylus Slider (carrousel et galerie produit, sans dépendances) : la galerie du produit, les pages d'album, les produits associés et de vente incitative, les carrousels de la page d'accueil et du blog peuvent l'utiliser."
+"Every use has its own switch, per store view, and all are off after installation. With a switch off, the theme's or the blog's own gallery or carousel stays exactly as it was. The styles are loaded only on store views where a use is on.","Chaque usage a son interrupteur, par vue de magasin, et tous sont désactivés après l'installation. Interrupteur désactivé, la galerie ou le carrousel du thème ou du blog reste exactement comme avant. Les styles ne sont chargés que sur les vues de magasin où un usage est activé."
+"The product gallery, the album pages and the related products need a theme whose templates ask this module; SMCstylus Blog 3.52.0 or later does it for its carousels.","La galerie du produit, les pages d'album et les produits associés nécessitent un thème dont les gabarits interrogent ce module ; SMCstylus Blog 3.52.0 ou ultérieur le fait pour ses carrousels."
+2. General,2. Général
+Setting,Réglage
+What it does,Ce qu'il fait
+"The library's theme: colours and shape of the cards, arrows, dots and buttons. Default: Classic.","Le thème de la bibliothèque : couleurs et forme des cartes, flèches, points et boutons. Par défaut : Classic."
+The style of the dots next to the arrows of every carousel. Default: Round dots.,Le style des points à côté des flèches de chaque carrousel. Par défaut : Points ronds.
+3. Product gallery,3. Galerie du produit
+"The large image with the thumbnails under it: magnifier on hover, fullscreen with zoom on click, swipe on phones. The first image is printed by the server and the frame is reserved, so nothing jumps; the other images load when they are near. Choosing a colour or size swaps the images as with the theme's gallery.","La grande image avec les vignettes dessous : loupe au survol, plein écran avec zoom au clic, balayage sur téléphone. La première image est écrite par le serveur et le cadre est réservé, donc rien ne saute ; les autres images se chargent lorsqu'elles sont proches. Choisir une couleur ou une taille change les images comme avec la galerie du thème."
+Default: No.,Par défaut : Non.
+"Time between two images; 0 = no autoplay. Default: 3000. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Temps entre deux images ; 0 = pas de lecture automatique. Par défaut : 3000. Elle s'arrête au survol, au focus clavier, dans un onglet caché et hors écran."
+Over the bottom of the image. Default: Yes.,Sur le bas de l'image. Par défaut : Oui.
+After the last image comes the first. Default: Yes.,Après la dernière image vient la première. Par défaut : Oui.
+A long press shows a round lens above the finger. Default: Yes.,Un appui long affiche une loupe ronde au-dessus du doigt. Par défaut : Oui.
+4. Gallery album pages,4. Pages d'album
+"With the Bss Gallery extension: each album page shows the large image with its title and description under it and a strip of thumbnails below (6 on a wide strip, 4 on a narrow one, centred when there are fewer). A click opens fullscreen with zoom. The list of albums stays as it is.","Avec l'extension Bss Gallery : chaque page d'album affiche la grande image avec son titre et sa description dessous et une bande de vignettes en bas (6 sur une bande large, 4 sur une bande étroite, centrées s'il y en a moins). Un clic ouvre le plein écran avec zoom. La liste des albums reste telle quelle."
+YouTube and Vimeo videos and .mp4 / .webm files play in the gallery; any other video stays a link under the image.,Les vidéos YouTube et Vimeo et les fichiers .mp4 / .webm se lisent dans la galerie ; toute autre vidéo reste un lien sous l'image.
+5. Carousels,5. Carrousels
+"Related products, the blog's articles about a product and the blog's carousels share one look: the title on the left, the dots and the arrows on its right, and cards of one size: same width, same image area, the name on two lines, the price on one. As many cards as fit the width are shown; the others scroll. A discounted product shows the old price crossed out and the theme's discount badge on the image. A link keeps its colour on mouse over and once visited; only the name is underlined.","Les produits associés, les articles du blog sur un produit et les carrousels du blog partagent un même aspect : le titre à gauche, les points et les flèches à sa droite, et des cartes de même taille : même largeur, même zone d'image, le nom sur deux lignes, le prix sur une. Autant de cartes que la largeur le permet sont affichées ; les autres défilent. Un produit en promotion affiche l'ancien prix barré et le badge de remise du thème sur l'image. Un lien garde sa couleur au survol et une fois visité ; seul le nom est souligné."
+Related products and articles about a product. The blog's other carousels follow the Carousel Library setting of SMCstylus Blog.,Produits associés et articles sur un produit. Les autres carrousels du blog suivent le réglage Carousel Library de SMCstylus Blog.
+"Every card keeps this width. Defaults: related products 272, articles about a product 212, blog carousels 215.","Chaque carte garde cette largeur. Par défaut : produits associés 272, articles sur un produit 212, carrousels du blog 215."
+Default: 15.,Par défaut : 15.
+"Time between two moves; 0 = no autoplay. Defaults: related products 4000, articles about a product 0. The blog's other carousels have none.","Temps entre deux mouvements ; 0 = pas de lecture automatique. Par défaut : produits associés 4000, articles sur un produit 0. Les autres carrousels du blog n'en ont pas."
+"Next to the arrows, when there is autoplay.","À côté des flèches, en cas de lecture automatique."
+After the last card comes the first. Default: Yes.,Après la dernière carte vient la première. Par défaut : Oui.
+"A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card. Default: Yes.","Un balayage continue sur sa lancée et s'arrête n'importe où, au lieu de se caler sur une carte. Par défaut : Oui."
+"With more cards, the dots become a moving window whose edge dots shrink. 0 = all. Default: 5.","Avec plus de cartes, les points deviennent une fenêtre mobile dont les points du bord rétrécissent. 0 = tous. Par défaut : 5."
+The curve of the movement. Default: iOS (soft stop).,La courbe du mouvement. Par défaut : iOS (arrêt doux).
+"Related products: under each card. Default: No, the whole card opens the product.","Produits associés : sous chaque carte. Par défaut : Non, toute la carte ouvre le produit."
+"A template gets this module's view model (layout argument smc_slider), asks isOn() for its use and null-checks it, so it keeps working without the module. The library is available to RequireJS as smcSlider, with Slider and Gallery in it. The colours can be fine-tuned with the library's custom properties, for example:","Un gabarit reçoit le view model de ce module (argument de layout smc_slider), interroge isOn() pour son usage et vérifie null, donc il fonctionne aussi sans le module. La bibliothèque est disponible dans RequireJS sous le nom smcSlider, avec Slider et Gallery. Les couleurs peuvent être ajustées avec les propriétés CSS de la bibliothèque, par exemple :"
+Start the video when its slide is reached,Démarrer la vidéo quand sa diapositive est atteinte
+Carousels: Start the video when its slide is reached,Carrousels : démarrer la vidéo quand sa diapositive est atteinte
+"While a video plays, autoplay waits; it goes on 3 seconds after the video is paused or ends.","Pendant la lecture d'une vidéo, le défilement automatique attend ; il reprend 3 secondes après la mise en pause ou la fin de la vidéo."
+With sound,Avec le son
+Carousels: With sound,Carrousels : avec le son
+The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.,La vidéo démarre sans le son et le reste jusqu'à ce que le visiteur l'active dans le lecteur. Elle ne démarre pas pour les visiteurs qui ont demandé moins d'animations.
+For the carousels and the home banner. The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.,Pour les carrousels et la bannière de la page d'accueil. La vidéo démarre sans le son et le reste jusqu'à ce que le visiteur l'active dans le lecteur. Elle ne démarre pas pour les visiteurs qui ont demandé moins d'animations.
+Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.,Essaie avec le son. Les navigateurs le refusent généralement tant que le visiteur n'a pas utilisé la page ; la vidéo démarre alors sans le son.
+It starts muted and stays muted until the visitor unmutes it in the player. Default: No.,Elle démarre sans le son et le reste jusqu'à ce que le visiteur l'active dans le lecteur. Par défaut : Non.
+"Shown when the setting above is Yes. Tries with sound; browsers usually refuse that until the visitor has used the page, then it starts muted. Default: No.","Affiché quand le réglage ci-dessus est sur Oui. Essaie avec le son ; les navigateurs le refusent généralement tant que le visiteur n'a pas utilisé la page, elle démarre alors sans le son. Par défaut : Non."

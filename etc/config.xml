@@ -1,0 +1,104 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_Slider – Default Configuration.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-slider
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <smc_slider>
+            <general>
+                <theme>classic</theme>
+                <dots>dot</dots>
+                <carousel_video_autoplay>0</carousel_video_autoplay>
+                <carousel_video_sound>0</carousel_video_sound>
+            </general>
+            <gallery>
+                <enabled>0</enabled>
+                <autoplay>3000</autoplay>
+                <autoplay_button>1</autoplay_button>
+                <loop>1</loop>
+                <magnify_touch>1</magnify_touch>
+                <discount_label>1</discount_label>
+                <other_labels>0</other_labels>
+                <video_autoplay>0</video_autoplay>
+                <video_sound>0</video_sound>
+            </gallery>
+            <album>
+                <enabled>0</enabled>
+                <loop>1</loop>
+                <magnify_touch>1</magnify_touch>
+                <video_autoplay>0</video_autoplay>
+                <video_sound>0</video_sound>
+            </album>
+            <related>
+                <enabled>0</enabled>
+                <card_width>272</card_width>
+                <gap>15</gap>
+                <autoplay>4000</autoplay>
+                <autoplay_button>1</autoplay_button>
+                <loop>1</loop>
+                <free>1</free>
+                <dots_max>5</dots_max>
+                <easing>ios</easing>
+                <add_to_cart>0</add_to_cart>
+            </related>
+            <blog_product_posts>
+                <enabled>0</enabled>
+                <card_width>212</card_width>
+                <gap>15</gap>
+                <autoplay>0</autoplay>
+                <autoplay_button>0</autoplay_button>
+                <loop>1</loop>
+                <free>1</free>
+                <dots_max>5</dots_max>
+                <easing>ios</easing>
+            </blog_product_posts>
+            <blog_carousels>
+                <card_width>215</card_width>
+                <gap>15</gap>
+                <loop>1</loop>
+                <free>1</free>
+                <dots_max>5</dots_max>
+                <easing>ios</easing>
+            </blog_carousels>
+            <home_banner>
+                <enabled>0</enabled>
+                <autoplay>3000</autoplay>
+                <loop>1</loop>
+                <touch_drag>0</touch_drag>
+            </home_banner>
+            <home_products>
+                <enabled>0</enabled>
+                <card_width>265</card_width>
+                <gap>20</gap>
+                <autoplay>0</autoplay>
+                <autoplay_button>0</autoplay_button>
+                <loop>1</loop>
+                <free>1</free>
+                <dots_max>5</dots_max>
+                <easing>ios</easing>
+            </home_products>
+            <home_inspiration>
+                <enabled>0</enabled>
+            </home_inspiration>
+            <upsell>
+                <enabled>0</enabled>
+                <card_width>155</card_width>
+                <gap>15</gap>
+                <autoplay>0</autoplay>
+                <autoplay_button>0</autoplay_button>
+                <loop>1</loop>
+                <free>1</free>
+                <dots_max>5</dots_max>
+                <easing>ios</easing>
+            </upsell>
+        </smc_slider>
+    </default>
+</config>

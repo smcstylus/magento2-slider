@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_Slider – Admin menu.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-slider
+ */
+-->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="SMCstylus_Slider::section" title="Slider" module="SMCstylus_Slider"
+             parent="SMCstylus_MainCore::root" sortOrder="390" resource="Magento_Backend::admin"/>
+        <add id="SMCstylus_Slider::config" title="Configuration" module="SMCstylus_Slider"
+             parent="SMCstylus_Slider::section" action="adminhtml/system_config/edit/section/smc_slider"
+             sortOrder="391" resource="SMCstylus_Slider::config"/>
+        <add id="SMCstylus_Slider::help" title="Help" module="SMCstylus_Slider"
+             parent="SMCstylus_Slider::section" action="smcslider/help/index" sortOrder="392"
+             resource="SMCstylus_Slider::help"/>
+        <add id="SMCstylus_Slider::about" title="About" module="SMCstylus_Slider"
+             parent="SMCstylus_Slider::section" action="smcslider/about/index" sortOrder="393"
+             resource="SMCstylus_Slider::about"/>
+    </menu>
+</config>

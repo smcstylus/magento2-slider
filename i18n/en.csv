@@ -1,0 +1,137 @@
+SMCstylus Slider - Help,SMCstylus Slider - Help
+SMCstylus Slider - About,SMCstylus Slider - About
+SMCstylus Modules,SMCstylus Modules
+Slider,Slider
+Configuration,Configuration
+Help,Help
+About Page,About Page
+About,About
+General,General
+"Every use below has its own switch and is off after installation; with a switch off, the theme's own gallery or carousel stays.","Every use below has its own switch and is off after installation; with a switch off, the theme's own gallery or carousel stays."
+Look,Look
+"Colours and shape of the arrows, dots and buttons. A theme can fine-tune them with the --ss-* CSS custom properties.","Colours and shape of the arrows, dots and buttons. A theme can fine-tune them with the --ss-* CSS custom properties."
+Dots of the Carousels,Dots of the Carousels
+The dots next to a carousel's arrows. The product gallery uses thumbnails instead.,The dots next to a carousel's arrows. The product gallery uses thumbnails instead.
+Product Gallery,Product Gallery
+"The product page gallery: the large image with the thumbnails under it, magnifier on hover, fullscreen on click. Needs a theme whose gallery template supports it.","The product page gallery: the large image with the thumbnails under it, magnifier on hover, fullscreen on click. Needs a theme whose gallery template supports it."
+Use SMCstylus Slider,Use SMCstylus Slider
+Autoplay (ms),Autoplay (ms)
+"Time between two images; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Time between two images; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen."
+Pause / Play Button,Pause / Play Button
+Loop,Loop
+Magnifier on Phones,Magnifier on Phones
+A long press shows a round lens above the finger.,A long press shows a round lens above the finger.
+Discount Label,Discount Label
+"The theme's discount badge over the large image, while this gallery is in use.","The theme's discount badge over the large image, while this gallery is in use."
+"Other Labels (New, etc.)","Other Labels (New, etc.)"
+"The theme's other badges over the large image, while this gallery is in use.","The theme's other badges over the large image, while this gallery is in use."
+The theme's discount badge over the large image. Default: Yes.,The theme's discount badge over the large image. Default: Yes.
+The theme's other badges over the large image. Default: No.,The theme's other badges over the large image. Default: No.
+Banners,Banners
+Home Banner,Home Banner
+"The large banner at the top of the home page, one image at a time, with the dots over it. The first image shows at once, before any script. Needs a theme whose templates support it.","The large banner at the top of the home page, one image at a time, with the dots over it. The first image shows at once, before any script. Needs a theme whose templates support it."
+Swipe on Phones,Swipe on Phones
+Home: Product Carousels,Home: Product Carousels
+"The product carousels of the home page (Smartwave Filterproducts): the theme's cards, with this module's title row, dots and arrows. Needs a theme whose templates support it.","The product carousels of the home page (Smartwave Filterproducts): the theme's cards, with this module's title row, dots and arrows. Needs a theme whose templates support it."
+Home: Design Ideas Grid,Home: Design Ideas Grid
+"On phones (767 px and narrower) the design ideas grid of the home page becomes a slider, one card with the next one peeking in; on larger screens it stays a plain grid. Needs a theme whose templates support it.","On phones (767 px and narrower) the design ideas grid of the home page becomes a slider, one card with the next one peeking in; on larger screens it stays a plain grid. Needs a theme whose templates support it."
+Up-sell Products,Up-sell Products
+"The up-sell box on the product page: the same cards as the related products, without a title. Needs a theme whose templates support it.","The up-sell box on the product page: the same cards as the related products, without a title. Needs a theme whose templates support it."
+6. Home page and up-sell box,6. Home page and up-sell box
+"Each has its own switch. With all the Owl Carousel uses on and the gallery on, the page no longer requests Owl Carousel or Fotorama files.","Each has its own switch. With all the Owl Carousel uses on and the gallery on, the page no longer requests Owl Carousel or Fotorama files."
+"One image at a time, dots over it, the first image without waiting for a script. Default: a new image every 3000 ms, in a loop, no swipe on phones. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","One image at a time, dots over it, the first image without waiting for a script. Default: a new image every 3000 ms, in a loop, no swipe on phones. It pauses on hover, on keyboard focus, in a hidden tab and off screen."
+"The theme's own product cards stay; the title row, dots and arrows are this module's. Card width 265 px, 20 px between cards, no autoplay.","The theme's own product cards stay; the title row, dots and arrows are this module's. Card width 265 px, 20 px between cards, no autoplay."
+"A slider on phones, one card with the next one peeking in; a plain grid on larger screens.","A slider on phones, one card with the next one peeking in; a plain grid on larger screens."
+"The cards of the related products, square pictures, no title. Card width 155 px, no autoplay.","The cards of the related products, square pictures, no title. Card width 155 px, no autoplay."
+7. For theme developers,7. For theme developers
+Gallery Album Pages (Bss Gallery),Gallery Album Pages (Bss Gallery)
+"Each album page of the Bss Gallery extension as a gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The list of albums stays as it is. Needs a theme whose album template supports it.","Each album page of the Bss Gallery extension as a gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The list of albums stays as it is. Needs a theme whose album template supports it."
+Related Products,Related Products
+"The related / similar products carousel on the product page: the title on the left, the dots and the arrows on its right. Needs a theme whose templates support it.","The related / similar products carousel on the product page: the title on the left, the dots and the arrows on its right. Needs a theme whose templates support it."
+Card Width (px),Card Width (px)
+Every card keeps this width; as many as fit the width are shown and the others scroll.,Every card keeps this width; as many as fit the width are shown and the others scroll.
+Space between Cards (px),Space between Cards (px)
+"Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen."
+Free Scrolling,Free Scrolling
+"A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.","A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card."
+Most Dots Shown,Most Dots Shown
+"With more cards, the dots become a moving window. 0 = all.","With more cards, the dots become a moving window. 0 = all."
+Motion,Motion
+Add-to-Cart Button,Add-to-Cart Button
+"Under each card. Without it, the whole card opens the product.","Under each card. Without it, the whole card opens the product."
+Blog: Articles about This Product,Blog: Articles about This Product
+"The carousel of SMCstylus Blog's ""Articles about this product"" widget on the product page (Display: Carousel).","The carousel of SMCstylus Blog's ""Articles about this product"" widget on the product page (Display: Carousel)."
+Blog Carousels,Blog Carousels
+"Recent, popular and related posts and the products of a post. They use SMCstylus Slider when SMCstylus Blog's ""Carousel Library"" setting says so, with no autoplay.","Recent, popular and related posts and the products of a post. They use SMCstylus Slider when SMCstylus Blog's ""Carousel Library"" setting says so, with no autoplay."
+Open fullscreen,Open fullscreen
+Close,Close
+Image %1,Image %1
+Play video,Play video
+Images,Images
+Product images,Product images
+Thumbnails,Thumbnails
+Carousel,Carousel
+Previous,Previous
+Next,Next
+%1 of %2,%1 of %2
+Go to slide %1,Go to slide %1
+Play,Play
+Pause,Pause
+iOS (soft stop),iOS (soft stop)
+Smooth,Smooth
+Snappy,Snappy
+Spring,Spring
+Back,Back
+Linear,Linear
+Round dots,Round dots
+Bar (the active dot stretches),Bar (the active dot stretches)
+Lines,Lines
+Capsule,Capsule
+None,None
+Plain,Plain
+Classic,Classic
+Aurora,Aurora
+Vision,Vision
+Mono,Mono
+1. What it does,1. What it does
+"The module brings the SMCstylus Slider library (carousel and product gallery, no dependencies) to the shop: the product gallery, the gallery album pages, the related and up-sell products, the home page carousels and the blog carousels can run on it.","The module brings the SMCstylus Slider library (carousel and product gallery, no dependencies) to the shop: the product gallery, the gallery album pages, the related and up-sell products, the home page carousels and the blog carousels can run on it."
+"Every use has its own switch, per store view, and all are off after installation. With a switch off, the theme's or the blog's own gallery or carousel stays exactly as it was. The styles are loaded only on store views where a use is on.","Every use has its own switch, per store view, and all are off after installation. With a switch off, the theme's or the blog's own gallery or carousel stays exactly as it was. The styles are loaded only on store views where a use is on."
+"The product gallery, the album pages and the related products need a theme whose templates ask this module; SMCstylus Blog 3.52.0 or later does it for its carousels.","The product gallery, the album pages and the related products need a theme whose templates ask this module; SMCstylus Blog 3.52.0 or later does it for its carousels."
+2. General,2. General
+Setting,Setting
+What it does,What it does
+"The library's theme: colours and shape of the cards, arrows, dots and buttons. Default: Classic.","The library's theme: colours and shape of the cards, arrows, dots and buttons. Default: Classic."
+The style of the dots next to the arrows of every carousel. Default: Round dots.,The style of the dots next to the arrows of every carousel. Default: Round dots.
+3. Product gallery,3. Product gallery
+"The large image with the thumbnails under it: magnifier on hover, fullscreen with zoom on click, swipe on phones. The first image is printed by the server and the frame is reserved, so nothing jumps; the other images load when they are near. Choosing a colour or size swaps the images as with the theme's gallery.","The large image with the thumbnails under it: magnifier on hover, fullscreen with zoom on click, swipe on phones. The first image is printed by the server and the frame is reserved, so nothing jumps; the other images load when they are near. Choosing a colour or size swaps the images as with the theme's gallery."
+Default: No.,Default: No.
+"Time between two images; 0 = no autoplay. Default: 3000. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Time between two images; 0 = no autoplay. Default: 3000. It pauses on hover, on keyboard focus, in a hidden tab and off screen."
+Over the bottom of the image. Default: Yes.,Over the bottom of the image. Default: Yes.
+After the last image comes the first. Default: Yes.,After the last image comes the first. Default: Yes.
+A long press shows a round lens above the finger. Default: Yes.,A long press shows a round lens above the finger. Default: Yes.
+4. Gallery album pages,4. Gallery album pages
+"With the Bss Gallery extension: each album page shows the large image with its title and description under it and a strip of thumbnails below (6 on a wide strip, 4 on a narrow one, centred when there are fewer). A click opens fullscreen with zoom. The list of albums stays as it is.","With the Bss Gallery extension: each album page shows the large image with its title and description under it and a strip of thumbnails below (6 on a wide strip, 4 on a narrow one, centred when there are fewer). A click opens fullscreen with zoom. The list of albums stays as it is."
+YouTube and Vimeo videos and .mp4 / .webm files play in the gallery; any other video stays a link under the image.,YouTube and Vimeo videos and .mp4 / .webm files play in the gallery; any other video stays a link under the image.
+5. Carousels,5. Carousels
+"Related products, the blog's articles about a product and the blog's carousels share one look: the title on the left, the dots and the arrows on its right, and cards of one size: same width, same image area, the name on two lines, the price on one. As many cards as fit the width are shown; the others scroll. A discounted product shows the old price crossed out and the theme's discount badge on the image. A link keeps its colour on mouse over and once visited; only the name is underlined.","Related products, the blog's articles about a product and the blog's carousels share one look: the title on the left, the dots and the arrows on its right, and cards of one size: same width, same image area, the name on two lines, the price on one. As many cards as fit the width are shown; the others scroll. A discounted product shows the old price crossed out and the theme's discount badge on the image. A link keeps its colour on mouse over and once visited; only the name is underlined."
+Related products and articles about a product. The blog's other carousels follow the Carousel Library setting of SMCstylus Blog.,Related products and articles about a product. The blog's other carousels follow the Carousel Library setting of SMCstylus Blog.
+"Every card keeps this width. Defaults: related products 272, articles about a product 212, blog carousels 215.","Every card keeps this width. Defaults: related products 272, articles about a product 212, blog carousels 215."
+Default: 15.,Default: 15.
+"Time between two moves; 0 = no autoplay. Defaults: related products 4000, articles about a product 0. The blog's other carousels have none.","Time between two moves; 0 = no autoplay. Defaults: related products 4000, articles about a product 0. The blog's other carousels have none."
+"Next to the arrows, when there is autoplay.","Next to the arrows, when there is autoplay."
+After the last card comes the first. Default: Yes.,After the last card comes the first. Default: Yes.
+"A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card. Default: Yes.","A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card. Default: Yes."
+"With more cards, the dots become a moving window whose edge dots shrink. 0 = all. Default: 5.","With more cards, the dots become a moving window whose edge dots shrink. 0 = all. Default: 5."
+The curve of the movement. Default: iOS (soft stop).,The curve of the movement. Default: iOS (soft stop).
+"Related products: under each card. Default: No, the whole card opens the product.","Related products: under each card. Default: No, the whole card opens the product."
+"A template gets this module's view model (layout argument smc_slider), asks isOn() for its use and null-checks it, so it keeps working without the module. The library is available to RequireJS as smcSlider, with Slider and Gallery in it. The colours can be fine-tuned with the library's custom properties, for example:","A template gets this module's view model (layout argument smc_slider), asks isOn() for its use and null-checks it, so it keeps working without the module. The library is available to RequireJS as smcSlider, with Slider and Gallery in it. The colours can be fine-tuned with the library's custom properties, for example:"
+Start the video when its slide is reached,Start the video when its slide is reached
+Carousels: Start the video when its slide is reached,Carousels: Start the video when its slide is reached
+"While a video plays, autoplay waits; it goes on 3 seconds after the video is paused or ends.","While a video plays, autoplay waits; it goes on 3 seconds after the video is paused or ends."
+With sound,With sound
+Carousels: With sound,Carousels: With sound
+The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.,The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.
+For the carousels and the home banner. The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.,For the carousels and the home banner. The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.
+Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.,Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.
+It starts muted and stays muted until the visitor unmutes it in the player. Default: No.,It starts muted and stays muted until the visitor unmutes it in the player. Default: No.
+"Shown when the setting above is Yes. Tries with sound; browsers usually refuse that until the visitor has used the page, then it starts muted. Default: No.","Shown when the setting above is Yes. Tries with sound; browsers usually refuse that until the visitor has used the page, then it starts muted. Default: No."

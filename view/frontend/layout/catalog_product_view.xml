@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_Slider – Product page: the view model for the theme templates (gallery, labels, related products). A theme template reads $block->getData('smc_slider') and null-checks it.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-slider
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="product.info.media.image">
+            <arguments>
+                <argument name="smc_slider" xsi:type="object">SMCstylus\Slider\ViewModel\Slider</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceBlock name="product.info.media.labels">
+            <arguments>
+                <argument name="smc_slider" xsi:type="object">SMCstylus\Slider\ViewModel\Slider</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceBlock name="catalog.product.related">
+            <arguments>
+                <argument name="smc_slider" xsi:type="object">SMCstylus\Slider\ViewModel\Slider</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceBlock name="product.info.upsell">
+            <arguments>
+                <argument name="smc_slider" xsi:type="object">SMCstylus\Slider\ViewModel\Slider</argument>
+            </arguments>
+        </referenceBlock>
+        <referenceBlock name="pattern.related">
+            <arguments>
+                <argument name="smc_slider" xsi:type="object">SMCstylus\Slider\ViewModel\Slider</argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>

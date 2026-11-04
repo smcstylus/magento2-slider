@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+/**
+ * SMCstylus_Slider – Styles in the head, on store views where a use is on.
+ *
+ * @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ * @copyright Copyright (c) 2026 Mihai Calin Simion
+ * @license   MIT, see the LICENSE file
+ * @link      https://github.com/smcstylus/magento2-slider
+ */
+-->
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="head.additional">
+            <block class="Magento\Framework\View\Element\Template" name="smcstylus.slider.head"
+                   template="SMCstylus_Slider::head.phtml">
+                <arguments>
+                    <argument name="smc_slider" xsi:type="object">SMCstylus\Slider\ViewModel\Slider</argument>
+                </arguments>
+            </block>
+        </referenceBlock>
+    </body>
+</page>

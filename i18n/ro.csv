@@ -1,0 +1,137 @@
+SMCstylus Slider - Help,SMCstylus Slider - Ajutor
+SMCstylus Slider - About,SMCstylus Slider - Despre
+SMCstylus Modules,Module SMCstylus
+Slider,Slider
+Configuration,Configurare
+Help,Ajutor
+About Page,Pagina Despre
+About,Despre
+General,General
+"Every use below has its own switch and is off after installation; with a switch off, the theme's own gallery or carousel stays.","Fiecare utilizare de mai jos are comutatorul ei și e oprită după instalare; cu un comutator oprit, rămâne galeria sau caruselul temei."
+Look,Aspect
+"Colours and shape of the arrows, dots and buttons. A theme can fine-tune them with the --ss-* CSS custom properties.","Culorile și forma săgeților, punctelor și butoanelor. O temă le poate regla fin cu proprietățile CSS --ss-*."
+Dots of the Carousels,Punctele caruselelor
+The dots next to a carousel's arrows. The product gallery uses thumbnails instead.,Punctele de lângă săgețile unui carusel. Galeria de produs folosește în schimb miniaturi.
+Product Gallery,Galeria de produs
+"The product page gallery: the large image with the thumbnails under it, magnifier on hover, fullscreen on click. Needs a theme whose gallery template supports it.","Galeria din pagina produsului: imaginea mare cu miniaturile sub ea, lupă la trecerea cu mouse-ul, ecran complet la clic. E nevoie de o temă al cărei șablon de galerie o suportă."
+Use SMCstylus Slider,Folosește SMCstylus Slider
+Autoplay (ms),Redare automată (ms)
+"Time between two images; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Timpul dintre două imagini; 0 = fără redare automată. Se oprește la trecerea cu mouse-ul, la focus de tastatură, în fila ascunsă și în afara ecranului."
+Pause / Play Button,Buton pauză / redare
+Loop,Buclă
+Magnifier on Phones,Lupă pe telefoane
+A long press shows a round lens above the finger.,O apăsare lungă arată o lupă rotundă deasupra degetului.
+Discount Label,Eticheta de reducere
+"The theme's discount badge over the large image, while this gallery is in use.","Insigna de reducere a temei peste imaginea mare, cât timp se folosește această galerie."
+"Other Labels (New, etc.)",Alte etichete (nou etc.)
+"The theme's other badges over the large image, while this gallery is in use.","Celelalte insigne ale temei peste imaginea mare, cât timp se folosește această galerie."
+The theme's discount badge over the large image. Default: Yes.,Insigna de reducere a temei peste imaginea mare. Implicit: Da.
+The theme's other badges over the large image. Default: No.,Celelalte insigne ale temei peste imaginea mare. Implicit: Nu.
+Banners,Bannere
+Home Banner,Bannerul paginii principale
+"The large banner at the top of the home page, one image at a time, with the dots over it. The first image shows at once, before any script. Needs a theme whose templates support it.","Bannerul mare din partea de sus a paginii principale, câte o imagine, cu punctele peste ea. Prima imagine apare imediat, înainte de orice script. E nevoie de o temă ale cărei șabloane îl suportă."
+Swipe on Phones,Glisare pe telefoane
+Home: Product Carousels,Pagina principală: carusele de produse
+"The product carousels of the home page (Smartwave Filterproducts): the theme's cards, with this module's title row, dots and arrows. Needs a theme whose templates support it.","Caruselele de produse din pagina principală (Smartwave Filterproducts): cardurile temei, cu rândul de titlu, punctele și săgețile acestui modul. E nevoie de o temă ale cărei șabloane le suportă."
+Home: Design Ideas Grid,Pagina principală: grila de idei de design
+"On phones (767 px and narrower) the design ideas grid of the home page becomes a slider, one card with the next one peeking in; on larger screens it stays a plain grid. Needs a theme whose templates support it.","Pe telefoane (767 px și mai îngust) grila de idei de design din pagina principală devine un slider, un card cu următorul ivindu-se; pe ecrane mai mari rămâne o grilă simplă. E nevoie de o temă ale cărei șabloane o suportă."
+Up-sell Products,Produse up-sell
+"The up-sell box on the product page: the same cards as the related products, without a title. Needs a theme whose templates support it.","Caseta de up-sell din pagina produsului: aceleași carduri ca la produsele similare, fără titlu. E nevoie de o temă ale cărei șabloane o suportă."
+6. Home page and up-sell box,6. Pagina principală și caseta up-sell
+"Each has its own switch. With all the Owl Carousel uses on and the gallery on, the page no longer requests Owl Carousel or Fotorama files.","Fiecare are comutatorul lui. Cu toate utilizările Owl Carousel și galeria pornite, pagina nu mai cere fișiere Owl Carousel sau Fotorama."
+"One image at a time, dots over it, the first image without waiting for a script. Default: a new image every 3000 ms, in a loop, no swipe on phones. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Câte o imagine, punctele peste ea, prima imagine fără să aștepte un script. Implicit: o imagine nouă la 3000 ms, în buclă, fără glisare pe telefoane. Se oprește la trecerea cu mouse-ul, la focus de tastatură, în fila ascunsă și în afara ecranului."
+"The theme's own product cards stay; the title row, dots and arrows are this module's. Card width 265 px, 20 px between cards, no autoplay.","Cardurile de produs ale temei rămân; rândul de titlu, punctele și săgețile sunt ale acestui modul. Lățimea cardului 265 px, 20 px între carduri, fără redare automată."
+"A slider on phones, one card with the next one peeking in; a plain grid on larger screens.","Un slider pe telefoane, un card cu următorul ivindu-se; o grilă simplă pe ecrane mai mari."
+"The cards of the related products, square pictures, no title. Card width 155 px, no autoplay.","Cardurile produselor similare, imagini pătrate, fără titlu. Lățimea cardului 155 px, fără redare automată."
+7. For theme developers,7. Pentru dezvoltatorii de teme
+Gallery Album Pages (Bss Gallery),Paginile de album ale galeriei (Bss Gallery)
+"Each album page of the Bss Gallery extension as a gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The list of albums stays as it is. Needs a theme whose album template supports it.","Fiecare pagină de album a extensiei Bss Gallery ca galerie: imaginea mare cu titlul și descrierea sub ea, miniaturile dedesubt, ecran complet și zoom la clic. Lista de albume rămâne cum e. E nevoie de o temă al cărei șablon de album o suportă."
+Related Products,Produse similare
+"The related / similar products carousel on the product page: the title on the left, the dots and the arrows on its right. Needs a theme whose templates support it.","Caruselul de produse similare din pagina produsului: titlul în stânga, punctele și săgețile în dreapta lui. E nevoie de o temă ale cărei șabloane îl suportă."
+Card Width (px),Lățimea cardului (px)
+Every card keeps this width; as many as fit the width are shown and the others scroll.,"Fiecare card păstrează această lățime; se arată câte încap, iar celelalte se derulează."
+Space between Cards (px),Spațiu între carduri (px)
+"Time between two moves; 0 = no autoplay. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Timpul dintre două mișcări; 0 = fără redare automată. Se oprește la trecerea cu mouse-ul, la focus de tastatură, în fila ascunsă și în afara ecranului."
+Free Scrolling,Derulare liberă
+"A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card.","O glisare continuă cu inerție și se oprește oriunde, în loc să se fixeze pe un card."
+Most Dots Shown,Numărul maxim de puncte
+"With more cards, the dots become a moving window. 0 = all.","Cu mai multe carduri, punctele devin o fereastră mobilă. 0 = toate."
+Motion,Mișcare
+Add-to-Cart Button,Buton Adaugă în coș
+"Under each card. Without it, the whole card opens the product.","Sub fiecare card. Fără el, tot cardul deschide produsul."
+Blog: Articles about This Product,Blog: Articole despre acest produs
+"The carousel of SMCstylus Blog's ""Articles about this product"" widget on the product page (Display: Carousel).","Caruselul widgetului „Articole despre acest produs” din SMCstylus Blog, în pagina produsului (Afișare: Carusel)."
+Blog Carousels,Caruselele blogului
+"Recent, popular and related posts and the products of a post. They use SMCstylus Slider when SMCstylus Blog's ""Carousel Library"" setting says so, with no autoplay.","Articolele recente, populare și asemănătoare și produsele unui articol. Folosesc SMCstylus Slider când setarea „Carousel Library” din SMCstylus Blog o cere, fără redare automată."
+Open fullscreen,Deschide pe tot ecranul
+Close,Închide
+Image %1,Imaginea %1
+Play video,Redă videoclipul
+Images,Imagini
+Product images,Imaginile produsului
+Thumbnails,Miniaturi
+Carousel,Carusel
+Previous,Înapoi
+Next,Înainte
+%1 of %2,%1 din %2
+Go to slide %1,Mergi la elementul %1
+Play,Pornește
+Pause,Pauză
+iOS (soft stop),iOS (oprire lină)
+Smooth,Lină
+Snappy,Rapidă
+Spring,Elastică
+Back,Cu revenire
+Linear,Liniară
+Round dots,Puncte rotunde
+Bar (the active dot stretches),Bară (punctul activ se alungește)
+Lines,Linii
+Capsule,Capsulă
+None,Fără
+Plain,Simplu
+Classic,Classic
+Aurora,Aurora
+Vision,Vision
+Mono,Mono
+1. What it does,1. Ce face
+"The module brings the SMCstylus Slider library (carousel and product gallery, no dependencies) to the shop: the product gallery, the gallery album pages, the related and up-sell products, the home page carousels and the blog carousels can run on it.","Modulul aduce în magazin biblioteca SMCstylus Slider (carusel și galerie de produs, fără dependențe): galeria de produs, paginile de album, produsele similare și up-sell, caruselele paginii principale și ale blogului pot rula pe ea."
+"Every use has its own switch, per store view, and all are off after installation. With a switch off, the theme's or the blog's own gallery or carousel stays exactly as it was. The styles are loaded only on store views where a use is on.","Fiecare utilizare are comutatorul ei, pe store view, și toate sunt oprite după instalare. Cu un comutator oprit, galeria sau caruselul temei ori al blogului rămâne exact cum era. Stilurile se încarcă doar pe store view-urile unde o utilizare e pornită."
+"The product gallery, the album pages and the related products need a theme whose templates ask this module; SMCstylus Blog 3.52.0 or later does it for its carousels.","Galeria de produs, paginile de album și produsele similare au nevoie de o temă ale cărei șabloane întreabă acest modul; SMCstylus Blog 3.52.0 sau mai nou o face pentru caruselele lui."
+2. General,2. General
+Setting,Setare
+What it does,Ce face
+"The library's theme: colours and shape of the cards, arrows, dots and buttons. Default: Classic.","Tema bibliotecii: culorile și forma cardurilor, săgeților, punctelor și butoanelor. Implicit: Classic."
+The style of the dots next to the arrows of every carousel. Default: Round dots.,Stilul punctelor de lângă săgețile fiecărui carusel. Implicit: Puncte rotunde.
+3. Product gallery,3. Galeria de produs
+"The large image with the thumbnails under it: magnifier on hover, fullscreen with zoom on click, swipe on phones. The first image is printed by the server and the frame is reserved, so nothing jumps; the other images load when they are near. Choosing a colour or size swaps the images as with the theme's gallery.","Imaginea mare cu miniaturile sub ea: lupă la trecerea cu mouse-ul, ecran complet cu zoom la clic, glisare pe telefoane. Prima imagine e scrisă de server și cadrul e rezervat, deci nu sare nimic; celelalte imagini se încarcă atunci când sunt aproape. Alegerea unei culori sau mărimi schimbă imaginile ca la galeria temei."
+Default: No.,Implicit: Nu.
+"Time between two images; 0 = no autoplay. Default: 3000. It pauses on hover, on keyboard focus, in a hidden tab and off screen.","Timpul dintre două imagini; 0 = fără redare automată. Implicit: 3000. Se oprește la trecerea cu mouse-ul, la focus de tastatură, în fila ascunsă și în afara ecranului."
+Over the bottom of the image. Default: Yes.,Peste partea de jos a imaginii. Implicit: Da.
+After the last image comes the first. Default: Yes.,După ultima imagine vine prima. Implicit: Da.
+A long press shows a round lens above the finger. Default: Yes.,O apăsare lungă arată o lupă rotundă deasupra degetului. Implicit: Da.
+4. Gallery album pages,4. Paginile de album
+"With the Bss Gallery extension: each album page shows the large image with its title and description under it and a strip of thumbnails below (6 on a wide strip, 4 on a narrow one, centred when there are fewer). A click opens fullscreen with zoom. The list of albums stays as it is.","Cu extensia Bss Gallery: fiecare pagină de album arată imaginea mare cu titlul și descrierea sub ea și o bandă de miniaturi dedesubt (6 pe o bandă lată, 4 pe una îngustă, centrate când sunt mai puține). Un clic deschide ecranul complet cu zoom. Lista de albume rămâne cum e."
+YouTube and Vimeo videos and .mp4 / .webm files play in the gallery; any other video stays a link under the image.,Videoclipurile YouTube și Vimeo și fișierele .mp4 / .webm rulează în galerie; orice alt videoclip rămâne un link sub imagine.
+5. Carousels,5. Caruselele
+"Related products, the blog's articles about a product and the blog's carousels share one look: the title on the left, the dots and the arrows on its right, and cards of one size: same width, same image area, the name on two lines, the price on one. As many cards as fit the width are shown; the others scroll. A discounted product shows the old price crossed out and the theme's discount badge on the image. A link keeps its colour on mouse over and once visited; only the name is underlined.","Produsele similare, articolele blogului despre un produs și caruselele blogului au același aspect: titlul în stânga, punctele și săgețile în dreapta lui și carduri de aceeași mărime: aceeași lățime, aceeași zonă de imagine, numele pe două rânduri, prețul pe unul. Se arată câte carduri încap; celelalte se derulează. Un produs cu reducere arată prețul vechi tăiat și insigna de reducere a temei pe imagine. Un link își păstrează culoarea la trecerea cu mouse-ul și după vizitare; doar numele se subliniază."
+Related products and articles about a product. The blog's other carousels follow the Carousel Library setting of SMCstylus Blog.,Produsele similare și articolele despre un produs. Celelalte carusele ale blogului urmează setarea Carousel Library din SMCstylus Blog.
+"Every card keeps this width. Defaults: related products 272, articles about a product 212, blog carousels 215.","Fiecare card păstrează această lățime. Implicit: produse similare 272, articole despre un produs 212, caruselele blogului 215."
+Default: 15.,Implicit: 15.
+"Time between two moves; 0 = no autoplay. Defaults: related products 4000, articles about a product 0. The blog's other carousels have none.","Timpul dintre două mișcări; 0 = fără redare automată. Implicit: produse similare 4000, articole despre un produs 0. Celelalte carusele ale blogului nu au."
+"Next to the arrows, when there is autoplay.","Lângă săgeți, când există redare automată."
+After the last card comes the first. Default: Yes.,După ultimul card vine primul. Implicit: Da.
+"A swipe keeps gliding with momentum and stops anywhere, instead of snapping to a card. Default: Yes.","O glisare continuă cu inerție și se oprește oriunde, în loc să se fixeze pe un card. Implicit: Da."
+"With more cards, the dots become a moving window whose edge dots shrink. 0 = all. Default: 5.","Cu mai multe carduri, punctele devin o fereastră mobilă ale cărei puncte de la margine se micșorează. 0 = toate. Implicit: 5."
+The curve of the movement. Default: iOS (soft stop).,Curba mișcării. Implicit: iOS (oprire lină).
+"Related products: under each card. Default: No, the whole card opens the product.","Produse similare: sub fiecare card. Implicit: Nu, tot cardul deschide produsul."
+"A template gets this module's view model (layout argument smc_slider), asks isOn() for its use and null-checks it, so it keeps working without the module. The library is available to RequireJS as smcSlider, with Slider and Gallery in it. The colours can be fine-tuned with the library's custom properties, for example:","Un șablon primește view model-ul acestui modul (argument de layout smc_slider), întreabă isOn() pentru utilizarea lui și verifică null, deci funcționează și fără modul. Biblioteca e disponibilă în RequireJS ca smcSlider, cu Slider și Gallery în ea. Culorile se pot regla fin cu proprietățile CSS ale bibliotecii, de exemplu:"
+Start the video when its slide is reached,Pornește videoclipul când se ajunge la slide-ul lui
+Carousels: Start the video when its slide is reached,Caruseluri: pornește videoclipul când se ajunge la slide-ul lui
+"While a video plays, autoplay waits; it goes on 3 seconds after the video is paused or ends.","Cât timp rulează un videoclip, redarea automată așteaptă; continuă la 3 secunde după ce videoclipul este pus pe pauză sau se termină."
+With sound,Cu sunet
+Carousels: With sound,Caruseluri: cu sunet
+The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.,Videoclipul pornește fără sunet și rămâne așa până când vizitatorul îl activează în player. Nu pornește pentru vizitatorii care au cerut mișcare redusă.
+For the carousels and the home banner. The video starts muted and stays muted until the visitor unmutes it in the player. It does not start for visitors who asked for reduced motion.,Pentru caruseluri și bannerul de pe prima pagină. Videoclipul pornește fără sunet și rămâne așa până când vizitatorul îl activează în player. Nu pornește pentru vizitatorii care au cerut mișcare redusă.
+Tries with sound. Browsers usually refuse that until the visitor has used the page; then the video starts muted.,Încearcă cu sunet. De obicei browserele refuză asta până când vizitatorul a folosit pagina; atunci videoclipul pornește fără sunet.
+It starts muted and stays muted until the visitor unmutes it in the player. Default: No.,Pornește fără sunet și rămâne așa până când vizitatorul îl activează în player. Implicit: Nu.
+"Shown when the setting above is Yes. Tries with sound; browsers usually refuse that until the visitor has used the page, then it starts muted. Default: No.","Apare când setarea de mai sus este Da. Încearcă cu sunet; de obicei browserele refuză asta până când vizitatorul a folosit pagina, atunci pornește fără sunet. Implicit: Nu."
