@@ -4,6 +4,12 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.1] - 2026-11-04
+
+### Fixed
+
+- Carousels inside a CMS page or widget could stop every script of the page that starts from `data-mage-init`. A CMS page is parsed and printed again, and on some servers the JSON of the carousel's attribute came back with its double quotes unescaped. The carousel now starts from a `text/x-magento-init` script on its own id, which no server rewrites.
+
 ## [1.0.0] - 2026-11-04
 
 First public release, under the MIT licence. Needs SMCstylus Main Core 1.14.0 or later.

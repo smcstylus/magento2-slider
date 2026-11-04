@@ -209,17 +209,19 @@ class Slider implements ArgumentInterface
     public function carouselStart(string $use, string $title, string $class = '', string $tag = 'h3'): string
     {
         $options = $this->carouselOptions($use);
-        // JSON_HEX_APOS: inside a CMS page the content is parsed and printed again, attributes in single quotes when
-        // the value has double quotes; a French apostrophe in a label would then break the attribute.
-        $init = ['SMCstylus_Slider/js/carousel' => ['options' => $options]];
+        // In a script, not a data-mage-init attribute: inside a CMS page the content is parsed and printed again, and how
+        // attributes with double quotes come back depends on the server's libxml (on one host they broke the attribute,
+        // and with it every data-mage-init of the page).
+        $id = 'smc-ss-' . bin2hex(random_bytes(4));
+        $init = ['#' . $id => ['SMCstylus_Slider/js/carousel' => ['options' => $options]]];
         $tag = in_array($tag, ['h2', 'h3', 'h4', 'strong'], true) ? $tag : 'h3';
         $label = $this->escaper->escapeHtmlAttr($title !== '' ? $title : (string)__('Carousel'));
         $arrow = fn (string $k, string $d): string => '<button type="button" class="ss-arrow smc-ss-' . $k . '" aria-label="'
             . $this->escaper->escapeHtmlAttr((string)__($k === 'prev' ? 'Previous' : 'Next')) . '">'
             . '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="' . $d . '"/></svg></button>';
 
-        return '<div class="smc-ss smc-ss--' . $use . ' ' . $this->escaper->escapeHtmlAttr(trim($this->themeClass() . ' ' . $class)) . '"'
-            . ' data-mage-init="' . $this->escaper->escapeHtmlAttr((string)json_encode($init, JSON_HEX_APOS)) . '">'
+        return '<script type="text/x-magento-init">' . json_encode($init, JSON_HEX_TAG | JSON_HEX_AMP) . '</script>'
+            . '<div id="' . $id . '" class="smc-ss smc-ss--' . $use . ' ' . $this->escaper->escapeHtmlAttr(trim($this->themeClass() . ' ' . $class)) . '">'
             . '<div class="smc-ss-head">'
             . ($title !== '' ? '<' . $tag . ' class="smc-ss-title">' . $this->escaper->escapeHtml($title) . '</' . $tag . '>' : '')
             . '<div class="smc-ss-controls">'

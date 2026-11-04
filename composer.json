@@ -2,7 +2,7 @@
     "name": "smcstylus/module-slider",
     "description": "SMCstylus Slider (Magento 2) – the SMCstylus Slider library (carousel + product gallery) for the product gallery, the related products and the blog carousels, every use behind its own switch.",
     "type": "magento2-module",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "require": {
         "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
