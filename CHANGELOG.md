@@ -4,6 +4,18 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.2] - 2026-11-05
+
+### Changed
+
+- The product gallery's pause / play button sits under the large image, on the right, instead of over the picture or a video's own controls.
+- The SMCstylus Slider library 1.2.1.
+
+### Fixed
+
+- The gallery's pause / play button no longer also opens fullscreen.
+- Arrows, dots and buttons of galleries and carousels stay under the theme's open phone menu.
+
 ## [1.0.1] - 2026-11-04
 
 ### Fixed

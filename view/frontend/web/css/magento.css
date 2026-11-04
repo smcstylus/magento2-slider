@@ -45,7 +45,12 @@
 /* before the script: the first image in the final frame, and room for the thumbnails row */
 .smc-ssg:not(.smc-ssg--ready) > :is(picture, img) { display: block; width: 100%; aspect-ratio: var(--ssg-ratio, 1 / 1); }
 .smc-ssg:not(.smc-ssg--ready) img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.smc-ssg--many:not(.smc-ssg--ready) { padding-bottom: calc(var(--ssg-thumb) + 6px + var(--ssg-tgap)); }
+.smc-ssg--many:not(.smc-ssg--ready) { padding-bottom: calc(var(--ssg-thumb) + 6px + var(--ssg-tgap) + 42px); }
+/* the pause / play button under the large image, on the right, not over the picture or a video's own controls */
+.smc-ssg:not(.ssg-fs) .ssg-main:has(.ss-play) { padding-bottom: 42px; }
+.smc-ssg:not(.ssg-fs) .ssg-stage:has(.ss-play) { overflow: visible; }
+.smc-ssg:not(.ssg-fs) .ssg-stage:has(.ss-play) > .ss-viewport { border-radius: var(--ss-radius); }
+.smc-ssg:not(.ssg-fs) .ssg-stage > .ss-bar:has(.ss-play) { position: absolute; top: 100%; right: 0; left: auto; bottom: auto; justify-content: flex-end; margin: 4px 0 0; }
 
 /* album pages: the title over the description, under the image */
 .smc-ssg .ssg-caption { display: flex; flex-direction: column; gap: 4px; padding: 0 2px; }

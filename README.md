@@ -37,7 +37,7 @@
 | 📰 **Blog carousels** | Recent, popular and related posts, the products of a post and the articles about a product, with SMCstylus Blog. |
 | 🎚️ **One switch per use** | Per store view, all off after installation. With a switch off, the theme's or the blog's own gallery or carousel stays as it was. |
 
-The module carries the [SMCstylus Slider](https://github.com/smcstylus/smcstylus-slider) library 1.2.0 (no
+The module carries the [SMCstylus Slider](https://github.com/smcstylus/smcstylus-slider) library 1.2.1 (no
 dependencies) and its styles load only on store views where a use is on. With every Owl Carousel use and the
 gallery on, the page no longer requests Owl Carousel or Fotorama files.
 
