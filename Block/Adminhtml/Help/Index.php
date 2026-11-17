@@ -79,7 +79,7 @@ class Index extends AbstractHelp
                 'id' => 'album',
                 'title' => (string)__('4. Gallery album pages'),
                 'blocks' => [
-                    ['type' => 'p', 'text' => (string)__('With the Bss Gallery extension: each album page shows the large image with its title and description under it and a strip of thumbnails below (6 on a wide strip, 4 on a narrow one, centred when there are fewer). A click opens fullscreen with zoom. The list of albums stays as it is.')],
+                    ['type' => 'p', 'text' => (string)__('With SMCstylus Gallery or BSS Gallery, each album page shows the large image with its title and description under it and a strip of thumbnails below (6 on a wide strip, 4 on a narrow one, centred when there are fewer). A click opens fullscreen with zoom. Slider detects the gallery module automatically.')],
                     ['type' => 'p', 'text' => (string)__('YouTube and Vimeo videos and .mp4 / .webm files play in the gallery; any other video stays a link under the image.')],
                     ['type' => 'p', 'text' => (string)__('While a video plays, autoplay waits; it goes on 3 seconds after the video is paused or ends.')],
                     ['type' => 'table', 'head' => [(string)__('Setting'), (string)__('What it does')], 'rows' => [

@@ -31,7 +31,7 @@
 | | |
 | --- | --- |
 | 🖼️ **Product gallery** | Large image, thumbnails, magnifier, fullscreen with zoom, autoplay with a pause button, videos, the discount label. Keeps the API that configurable products and swatches call. |
-| 📚 **Album pages** | Each album of the Bss Gallery extension: large image with its title and description, thumbnail strip, fullscreen with zoom. |
+| 📚 **Album pages** | Albums from SMCstylus Gallery or BSS Gallery: large image with its title and description, thumbnail strip, fullscreen with zoom. |
 | 🛍️ **Product carousels** | Related and up-sell products, cards of one size, as many as fit the width, old price and discount label on discounted products. |
 | 🏠 **Home page** | Banner with the first image shown before any script, product carousels, a design ideas grid that becomes a slider on phones. |
 | 📰 **Blog carousels** | Recent, popular and related posts, the products of a post and the articles about a product, with SMCstylus Blog. |
@@ -102,7 +102,7 @@ who asked for reduced motion.
 
 <a href="media/readme/album.png"><img src="media/readme/album.png" alt="An album page: the album title and description, a large image with a fullscreen button, the image's title and description under it, and a centred strip of five thumbnails with the first one framed (demo data)" width="900"></a>
 
-<sub>An album of the Bss Gallery extension: the image's caption once, under the image, and the strip under it (demo data).</sub>
+<sub>An album from a compatible gallery module: the image's caption once, under the image, and the strip under it (demo data).</sub>
 
 The strip shows 6 thumbnails on a wide screen and 4 on a narrow one, centred when there are fewer. The list of
 albums stays as it is.

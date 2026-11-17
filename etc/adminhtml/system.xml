@@ -93,8 +93,8 @@
                 </field>
             </group>
             <group id="album" translate="label comment" sortOrder="25" showInDefault="1" showInWebsite="1" showInStore="1">
-                <label>Gallery Album Pages (Bss Gallery)</label>
-                <comment>Each album page of the Bss Gallery extension as a gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The list of albums stays as it is. Needs a theme whose album template supports it.</comment>
+                <label>Gallery Album Pages</label>
+                <comment>Album pages from SMCstylus Gallery or BSS Gallery: the large image with its title and description under it, the thumbnails below, fullscreen and zoom on click. The gallery module is detected automatically.</comment>
                 <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1" canRestore="1">
                     <label>Use SMCstylus Slider</label>
                     <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>

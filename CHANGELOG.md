@@ -4,6 +4,12 @@ All notable changes to this module are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.0.3] - 2026-11-17
+
+### Changed
+- Gallery album settings and help are provider-neutral and work automatically with SMCstylus Gallery while retaining
+  the existing BSS Gallery layout compatibility.
+
 ## [1.0.2] - 2026-11-05
 
 ### Changed
