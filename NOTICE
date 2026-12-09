@@ -1,11 +1,11 @@
 SMCstylus Slider (Magento 2 module)
-Copyright (c) 2026 Mihai Calin Simion. MIT, see the LICENSE file.
+Copyright (c) 2026 Mihai-Călin SIMION. MIT, see the LICENSE file.
 
 Bundled library, unmodified files from its dist/ folder:
 
   SMCstylus Slider 1.2.1 (carousel and product gallery)
   https://github.com/smcstylus/smcstylus-slider
-  Copyright (c) 2026 Mihai Calin Simion
+  Copyright (c) 2026 Mihai-Călin SIMION
   License: MIT (same text as the LICENSE file of this module)
 
   view/frontend/web/js/lib/smcstylus-slider.umd.min.js
