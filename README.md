@@ -210,6 +210,7 @@ hand if you do not reinstall.
 - Repository: <https://github.com/smcstylus/magento2-slider>
 - Changelog: [CHANGELOG.md](CHANGELOG.md)
 - Issues: <https://github.com/smcstylus/magento2-slider/issues>
+- Packagist: <https://packagist.org/packages/smcstylus/module-slider>
 
 ## License
 
